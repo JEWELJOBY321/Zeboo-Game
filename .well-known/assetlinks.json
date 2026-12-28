@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jewel.zeboo",
+      "sha256_cert_fingerprints": [
+        "D3:B8:8F:94:00:72:DC:91:2C:F3:CB:64:C7:7C:EE:3C:09:45:06:1C:0A:C9:14:32:9C:83:A5:F5:7F:42:77:93"
+      ]
+    }
+  }
+]
